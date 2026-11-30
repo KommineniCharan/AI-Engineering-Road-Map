@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "My Server": {
+      "type": "stdio",
+      "instructions": "One-line description of what this server does, shown in the Glaido app.",
+      "command": "uv",
+      "args": [
+        "--directory",
+        "/ABSOLUTE/PATH/TO/my-server",
+        "run",
+        "server.py"
+      ],
+      "env": {}
+    }
+  }
+}
